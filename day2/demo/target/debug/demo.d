@@ -1,0 +1,1 @@
+/home/aditya/Documents/rust/procedural_macros/day2/demo/target/debug/demo: /home/aditya/Documents/rust/procedural_macros/day2/custom_macro/src/lib.rs /home/aditya/Documents/rust/procedural_macros/day2/demo/src/main.rs
